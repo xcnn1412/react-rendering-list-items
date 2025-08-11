@@ -1,12 +1,9 @@
 import "./App.css";
+import ShowMovieList from "./componet/moivelist";
 
 function App() {
   return (
-    <div className="App">
-      <section className="movie-list-section">
-        {/* Render Movie Lists Here */}
-      </section>
-    </div>
+    <ShowMovieList />
   );
 }
 
